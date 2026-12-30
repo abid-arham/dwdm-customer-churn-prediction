@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,AUC
+Decision Tree,0.794,0.631,0.54,0.582,0.827
+KNN,0.788,0.607,0.57,0.588,0.832
+Naive Bayes,0.656,0.427,0.866,0.572,0.81
