@@ -82,7 +82,8 @@ def two_up_images(path1, cap1, path2, cap2, width=3.2):
 # =========================================================
 t = doc.add_paragraph()
 t.alignment = WD_ALIGN_PARAGRAPH.CENTER
-r = t.add_run("Customer Churn Prediction: A Comparison of Decision Tree, KNN, and Naive Bayes Classifiers")
+r = t.add_run("Who Will Leave Next? A Comparative Study of Decision Tree, KNN, and Naive Bayes "
+              "Classifiers for Customer Attrition Prediction")
 r.bold = True
 r.font.size = Pt(15)
 r.font.color.rgb = RGBColor(0x1F, 0x3A, 0x5F)

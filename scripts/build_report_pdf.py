@@ -70,7 +70,8 @@ def two_up(path1, cap1, path2, cap2, w=2.55 * inch, h=1.95 * inch):
 # TITLE
 # =========================================================
 flow.append(Paragraph(
-    "Customer Churn Prediction: A Comparison of Decision Tree, KNN, and Naive Bayes Classifiers",
+    "Who Will Leave Next? A Comparative Study of Decision Tree, KNN, and Naive Bayes Classifiers "
+    "for Customer Attrition Prediction",
     title_style))
 flow.append(Paragraph("Data Warehousing and Data Mining — Project Report", sub_style))
 flow.append(Paragraph("[Your Name] &nbsp;—&nbsp; [Student ID] &nbsp;—&nbsp; [Course/Section] &nbsp;—&nbsp; [Date]",
